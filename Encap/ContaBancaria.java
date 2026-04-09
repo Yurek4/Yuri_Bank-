@@ -18,7 +18,11 @@ public class ContaBancaria {
 		saldo = novoSaldo;
 	}
 	public void deposito(double valor) {
-		saldo = saldo + valor;
+		if(valor > 0) {
+			saldo = saldo + valor;
+		}else {
+			System.out.println("Você não pode depositar um valor igual ou menos que zero");
+		}
 	}
 	public void sacar(double valor) {
 		if(saldo>=valor) {
@@ -28,5 +32,6 @@ public class ContaBancaria {
 		}
 		
 	}
+	
 }
 
